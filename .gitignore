@@ -1,0 +1,14 @@
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+
+# IMPORTANT: Ignore the massive 4.3GB model weights (GitHub will reject the push if this is included)
+models_cache/
+
+# Ignore virtual environments if created later
+venv/
+env/
+.env
+
+# VSCode settings
+.vscode/
